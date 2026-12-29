@@ -1,0 +1,28 @@
+{
+ "titulo": "Exemplo didático — 30 s, 14 planos, 2 capítulos (motion-arquivo-longo)",
+ "audio": "audio/narracao.wav",
+ "longo": {
+  "capitulos": [
+   {"titulo": "I · O começo", "inicio": 0},
+   {"titulo": "II · O que mudou", "inicio": 371}
+  ],
+  "ancoras": [308, 644, 809],
+  "nota": "Exemplo mínimo só para testar as ferramentas. Troque fotos, textos e tempos pelo roteiro real; os assets 'placeholder_*.jpg' são fictícios."
+ },
+ "planos": [
+  {"tipo": "gancho_digitado", "inicio": 0, "fim": 14, "texto": "1826"},
+  {"tipo": "foto_pullout", "inicio": 14, "fim": 47, "foto": "placeholder_1.jpg", "ponto": [900, 800], "zoom": [1.35, 1.0], "curva": "entrada", "potencia": 2.0, "deriva": [[-16, 16], [8, -8]], "ganho": 0.9},
+  {"tipo": "foto_pullout", "inicio": 47, "fim": 77, "foto": "placeholder_2.jpg", "ponto": [1000, 900], "zoom": [1.0, 1.14], "deriva": [[12, -12], [-6, 6]], "ganho": 0.85},
+  {"tipo": "cartao_rotulo", "inicio": 77, "fim": 143, "foto": "placeholder_3.jpg", "largura": 600, "y_cartao": 470, "rotulo": "I · O começo", "lado": "dir", "rodape": "Exemplo didático", "camera": {"zoom": [1.04, 1.0], "dx": [24, -24], "dy": [8, -8]}},
+  {"tipo": "palavra_no_papel", "inicio": 143, "fim": 224, "palavras": [{"texto": "A primeira", "quadro": 146}, {"texto": "imagem", "quadro": 158}, {"texto": "que ninguém", "quadro": 173}, {"texto": "sabia", "quadro": 191}, {"texto": "ler.", "quadro": 206}]},
+  {"tipo": "foto_pullout", "inicio": 224, "fim": 308, "foto": "placeholder_1.jpg", "ponto": [980, 760], "zoom": [1.18, 1.05], "deriva": [[-14, 14], [8, -8]], "ganho": 0.82, "saturacao": 0.9, "palavras_grandes": [{"texto": "um", "quadro": 227}, {"texto": "quarto", "quadro": 254}, {"texto": "escuro,", "quadro": 281}, {"texto": "parado.", "quadro": 299}]},
+  {"tipo": "cartao_rotulo", "inicio": 308, "fim": 371, "foto": "placeholder_4.jpg", "largura": 600, "y_cartao": 470, "rotulo": "II · O que mudou", "lado": "esq", "rodape": "Exemplo didático", "camera": {"zoom": [1.0, 1.05], "dx": [-20, 20], "dy": [-6, 6]}},
+  {"tipo": "palavra_no_papel", "inicio": 371, "fim": 443, "palavras": [{"texto": "O metal", "quadro": 374}, {"texto": "guardou", "quadro": 389}, {"texto": "a luz", "quadro": 407}, {"texto": "do sol.", "quadro": 425}]},
+  {"tipo": "foto_pullout", "inicio": 443, "fim": 509, "foto": "placeholder_2.jpg", "ponto": [900, 820], "zoom": [1.24, 1.1], "deriva": [[18, -18], [-8, 8]], "ganho": 0.8, "palavras_grandes": [{"texto": "oito", "quadro": 446}, {"texto": "horas", "quadro": 470}, {"texto": "de espera.", "quadro": 491}]},
+  {"tipo": "odometro", "inicio": 509, "fim": 569, "de": 0, "ate": 8, "passo": 1, "duracao": 36, "corpo": 210, "rodape": "Horas de exposição"},
+  {"tipo": "foto_pullout", "inicio": 569, "fim": 644, "foto": "placeholder_5.jpg", "ponto": [1020, 880], "zoom": [1.0, 1.12], "curva": "linear", "deriva": [[14, -14], [-10, 10]], "ganho": 0.86, "saturacao": 0.9, "palavras_grandes": [{"texto": "a luz", "quadro": 572}, {"texto": "desenhou", "quadro": 596}, {"texto": "o telhado.", "quadro": 620}]},
+  {"tipo": "palavra_no_papel", "inicio": 644, "fim": 728, "palavras": [{"texto": "não era", "quadro": 647}, {"texto": "o mundo", "quadro": 665}, {"texto": "real,", "quadro": 683}, {"texto": "era", "quadro": 701}, {"texto": "um reflexo.", "quadro": 719}]},
+  {"tipo": "foto_pullout", "inicio": 728, "fim": 809, "foto": "placeholder_1.jpg", "ponto": [1000, 700], "zoom": [1.26, 1.1], "curva": "saida", "deriva": [[-24, 24], [-12, 12]], "ganho": 0.84, "palavras_grandes": [{"texto": "uma", "quadro": 731}, {"texto": "janela", "quadro": 755}, {"texto": "borrada.", "quadro": 779}]},
+  {"tipo": "moldura_legenda", "inicio": 809, "fim": 900, "foto": "placeholder_2.jpg", "ponto": [950, 850], "zoom_foto": 1.02, "ganho": 0.95, "legenda": [[{"texto": "o", "quadro": 812}, {"texto": "mundo", "quadro": 821}, {"texto": "mudou", "quadro": 830}], [{"texto": "em", "quadro": 851}, {"texto": "1826.", "quadro": 869}]]}
+ ]
+}

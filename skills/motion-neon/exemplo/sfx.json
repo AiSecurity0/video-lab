@@ -1,0 +1,7 @@
+[
+ {"tipo": "riser", "t": 7.0},
+ {"tipo": "impact", "t": 7.45},
+ {"tipo": "blip", "t": 11.2},
+ {"tipo": "whoosh", "t": 12.68},
+ {"tipo": "chime", "t": 18.55}
+]
