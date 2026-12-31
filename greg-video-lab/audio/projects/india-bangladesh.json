@@ -1,0 +1,22 @@
+{
+  "narration": {
+    "style": "energetic",
+    "speed": 1.08,
+    "segments": [
+      { "start": 0.15, "text": "Two neighbors, one bay.", "pause": 0.3 },
+      { "event": "zoom", "offset": 0.12, "text": "India runs from the Himalaya down to a tapering peninsula.", "pause": 0.3 },
+      { "event": "tuck", "offset": 0.12, "text": "Bangladesh sits tucked into India's eastern side.", "pause": 0.3 },
+      { "event": "wrap", "offset": 0.12, "text": "India wraps around it on three sides.", "pause": 0.25 },
+      { "event": "sea", "offset": 0.12, "text": "Only the south opens to the sea.", "pause": 0.3 },
+      { "event": "compare", "offset": 0.18, "text": "One peninsula, one river delta." }
+    ]
+  },
+  "music": { "style": "cinematic_ambient", "volumeDb": -19, "seed": 23 },
+  "effects": [
+    { "event": "zoom", "preset": "soft_whoosh", "duration": 1.2, "volumeDb": -18 },
+    { "event": "tuck", "preset": "transition_sweep", "volumeDb": -17 },
+    { "event": "wrap", "preset": "soft_whoosh", "duration": 1.1, "volumeDb": -19 },
+    { "event": "sea", "preset": "map_pin", "volumeDb": -17 },
+    { "event": "compare", "preset": "confirmation", "volumeDb": -18 }
+  ]
+}
