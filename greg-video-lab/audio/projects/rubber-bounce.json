@@ -1,0 +1,96 @@
+{
+  "narration": {
+    "style": "energetic",
+    "speed": 1.08,
+    "segments": [
+      {
+        "start": 0.15,
+        "text": "Watch this rubber ball.",
+        "pause": 0.28
+      },
+      {
+        "event": "drop",
+        "offset": 0.12,
+        "text": "Drop it, and it bounces back up.",
+        "pause": 0.3
+      },
+      {
+        "event": "why",
+        "offset": 0.04,
+        "text": "But why doesn't it just stop?",
+        "pause": 0.3
+      },
+      {
+        "event": "slow",
+        "offset": 1,
+        "text": "At the bottom, the ball squashes flat.",
+        "pause": 0.3
+      },
+      {
+        "event": "hold",
+        "offset": 0.3,
+        "text": "That squeeze is stored like a spring.",
+        "pause": 0.3
+      },
+      {
+        "event": "push",
+        "offset": 0.04,
+        "text": "Then it springs back and pushes off the floor.",
+        "pause": 0.3
+      },
+      {
+        "event": "replay",
+        "offset": 0.3,
+        "text": "Watch it again. Squash. Spring. Bounce."
+      }
+    ]
+  },
+  "music": {
+    "style": "futuristic_technology",
+    "bpm": 115,
+    "volumeDb": -17,
+    "seed": 33
+  },
+  "effects": [
+    {
+      "event": "drop",
+      "preset": "soft_whoosh",
+      "duration": 1.15,
+      "volumeDb": -19
+    },
+    {
+      "event": "impact",
+      "preset": "rubber_bounce",
+      "duration": 0.45,
+      "pitch": -4,
+      "volumeDb": -12
+    },
+    {
+      "event": "touch",
+      "preset": "rubber_bounce",
+      "duration": 1,
+      "pitch": -12,
+      "volumeDb": -17
+    },
+    {
+      "event": "push",
+      "preset": "spring_return",
+      "duration": 0.72,
+      "pitch": -2,
+      "volumeDb": -18
+    },
+    {
+      "start": 18.62,
+      "preset": "soft_whoosh",
+      "duration": 0.5,
+      "volumeDb": -22
+    },
+    {
+      "start": 21.01,
+      "preset": "rubber_bounce",
+      "duration": 0.38,
+      "pitch": -2,
+      "volumeDb": -15
+    }
+  ]
+}
