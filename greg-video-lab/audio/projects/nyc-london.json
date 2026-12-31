@@ -1,0 +1,65 @@
+{
+  "narration": {
+    "style": "energetic",
+    "speed": 1.08,
+    "segments": [
+      {
+        "start": 0.15,
+        "text": "New York to London: across one ocean.",
+        "pause": 0.3
+      },
+      {
+        "event": "flat",
+        "offset": 0.04,
+        "text": "On a flat map, a straight line looks shortest.",
+        "pause": 0.3
+      },
+      {
+        "event": "arc",
+        "offset": 0.04,
+        "text": "But Earth is a sphere, so the shortest route bows north, along the great circle.",
+        "pause": 0.3
+      },
+      {
+        "event": "distance",
+        "offset": 0.04,
+        "text": "About five thousand five hundred seventy kilometers from city to city.",
+        "pause": 0.3
+      },
+      {
+        "event": "arrive",
+        "offset": 0.04,
+        "text": "One route, across the Atlantic."
+      }
+    ]
+  },
+  "music": {
+    "style": "cinematic_ambient",
+    "volumeDb": -19,
+    "seed": 41
+  },
+  "effects": [
+    {
+      "event": "flat",
+      "preset": "soft_whoosh",
+      "duration": 0.9,
+      "volumeDb": -18
+    },
+    {
+      "event": "arc",
+      "preset": "soft_whoosh",
+      "duration": 1.4,
+      "volumeDb": -17
+    },
+    {
+      "event": "distance",
+      "preset": "confirmation",
+      "volumeDb": -17
+    },
+    {
+      "event": "arrive",
+      "preset": "map_pin",
+      "volumeDb": -18
+    }
+  ]
+}
