@@ -70,9 +70,19 @@ if [ -z "$CHROME_PATH" ]; then
   CHROME_PATH="$(find "$TOOLS/chrome" -type f \( -name chrome -o -name chrome-headless-shell \) 2>/dev/null | head -1 || true)"
   if command -v apt-get >/dev/null 2>&1; then
     apt-get update -qq >/dev/null 2>&1 || true
-    apt-get install -y -qq libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 \
+    # Ubuntu 24.04+ (Colab) usa sufixo t64 em algumas libs; 22.04/Debian usam o nome antigo.
+    CHROME_LIBS_T64="libnss3 libatk1.0-0t64 libatk-bridge2.0-0t64 libcups2t64 libdrm2 libxkbcommon0 \
+      libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 \
+      libatspi2.0-0t64 libxshmfence1 fonts-liberation"
+    CHROME_LIBS_LEGACY="libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 \
       libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2 libpango-1.0-0 libcairo2 \
-      fonts-liberation >/dev/null 2>&1 || true
+      libatspi2.0-0 libxshmfence1 fonts-liberation"
+    if ! apt-get install -y -qq $CHROME_LIBS_T64 >/dev/null 2>&1; then
+      apt-get install -y -qq $CHROME_LIBS_LEGACY >/dev/null 2>&1 || true
+    fi
+    if ldd "$CHROME_PATH" 2>/dev/null | grep -q "not found"; then
+      echo "AVISO: ainda faltam libs para o Chrome:"; ldd "$CHROME_PATH" | grep "not found" || true
+    fi
   fi
 fi
 [ -n "$CHROME_PATH" ] && [ -x "$CHROME_PATH" ] || { echo "ERRO: Chrome não encontrado"; exit 1; }
