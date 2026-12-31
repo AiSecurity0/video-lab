@@ -90,6 +90,8 @@ fi
 "$PY_SYS" -m pip install -q yt-dlp >/dev/null 2>&1 || true
 
 # ambiente para os próximos shells/células
+# (preserva os exports do Greg se o setup_greg_colab.sh já tiver rodado antes)
+GREG_SAVED="$(grep -E '^export (GREG_ROOT|GREG_PYTHON|CHROME_PATH)=|^# greg-tools|^export PATH=.*greg-tools' "$ROOT/.colab_env.sh" 2>/dev/null || true)"
 cat > "$ROOT/.colab_env.sh" <<EOF
 export VIDEO_LAB_ROOT="$ROOT"
 export CLAUDE_PLUGIN_ROOT="$ROOT"
@@ -97,6 +99,10 @@ export EDITLABS_DATA="$EDITLABS_DATA"
 export PYTHONUTF8=1
 export PATH="$ROOT/bin:\$HOME/.deno/bin:\$PATH"
 EOF
+if [ -n "$GREG_SAVED" ]; then
+  printf '%s\n' "$GREG_SAVED" >> "$ROOT/.colab_env.sh"
+fi
 
 echo "OK — ambientes prontos em $EDITLABS_DATA"
 echo "Para usar nesta sessão:  source $ROOT/.colab_env.sh"
+echo "Para os 6 estilos greg-*, rode também: bash $ROOT/colab/setup_greg_colab.sh"

@@ -1,0 +1,10 @@
+# gerado no Colab / execuções locais (não vai para o zip)
+.colab_env.sh
+__pycache__/
+*.pyc
+video-lab.zip
+greg-video-lab/node_modules/
+greg-video-lab/.venv/
+greg-video-lab/.models/
+greg-video-lab/renders/*
+!greg-video-lab/renders/.gitkeep
